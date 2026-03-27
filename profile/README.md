@@ -1,5 +1,7 @@
 # 🍕 Shipoora
 
+## [Наш Dev блог](https://dev.shipoora.ru)
+
 **SaaS-платформа для запуска сервиса доставки еды через Telegram**
 
 ---
